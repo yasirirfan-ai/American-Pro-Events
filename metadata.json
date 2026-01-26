@@ -1,0 +1,8 @@
+
+{
+  "name": "American Promotional Events East | TNT Fireworks Florence",
+  "description": "The headquarters of pyrotechnic excellence in Florence, AL. Providing the world's best fireworks, massive displays, and promotional event solutions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

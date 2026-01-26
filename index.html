@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>American Promotional Events | Florence, AL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Public+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --midnight: #0B0D17;
+        --pyro-gold: #FFD700;
+        --pyro-red: #FF3D00;
+        --neon-cyan: #00F5FF;
+      }
+      body {
+        font-family: 'Public Sans', sans-serif;
+        background-color: var(--midnight);
+        color: #ffffff;
+      }
+      h1, h2, h3, .heading-font {
+        font-family: 'Bungee', cursive;
+      }
+      .glow-text {
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+      }
+      .pyro-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+      }
+      .starfield {
+        background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px);
+        background-size: 80px 80px;
+        background-position: 0 0, 40px 40px;
+      }
+      .spark-animation {
+        animation: spark 2s infinite;
+      }
+      @keyframes spark {
+        0%, 100% { opacity: 0.5; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.1); filter: brightness(1.5); }
+      }
+      .diagonal-gradient {
+        background: linear-gradient(135deg, #0B0D17 0%, #1a1c2e 100%);
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="antialiased starfield diagonal-gradient">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
